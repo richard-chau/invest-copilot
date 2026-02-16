@@ -1,0 +1,179 @@
+XLK:
+  name: 科技
+  etf: XLK
+  subthemes:
+    半导体_算力:
+      stocks: [NVDA, AMD, AVGO]
+      description: AI芯片、GPU算力
+    半导体_存储:
+      stocks: [MU, WDC, STX]
+      description: 内存、存储芯片
+    半导体_设备:
+      stocks: [AMAT, KLAC, LRCX]
+      description: 半导体设备
+    软件_云:
+      stocks: [MSFT, ORCL, NOW, CRM]
+      description: 云计算、SaaS
+    软件_AI应用:
+      stocks: [PLTR, AI, PATH, SNOW]
+      description: AI应用软件
+
+XLF:
+  name: 金融
+  etf: XLF
+  subthemes:
+    银行_大行:
+      stocks: [JPM, BAC, WFC, C]
+      description: 大型商业银行
+    银行_地区:
+      stocks: [USB, PNC, TFC]
+      description: 地区性银行
+    资管:
+      stocks: [BLK, SCHW, BX]
+      description: 资产管理、券商
+    保险:
+      stocks: [BRK.B, JNJ, UNH]
+      description: 保险
+
+XLY:
+  name: 可选消费
+  etf: XLY
+  subthemes:
+    电商零售:
+      stocks: [AMZN, EBAY, MELI]
+      description: 电商平台
+    汽车:
+      stocks: [TSLA, GM, F, RIVN]
+      description: 汽车制造商
+    旅游休闲:
+      stocks: [BKNG, EXPE, ABNB]
+      description: 旅游、酒店
+    餐饮:
+      stocks: [MCD, SBUX, CMG]
+      description: 连锁餐饮
+
+XLE:
+  name: 能源
+  etf: XLE
+  subthemes:
+    油气综合:
+      stocks: [XOM, CVX, COP]
+      description: 综合油气
+    油服:
+      stocks: [SLB, HAL, BKR]
+      description: 油田服务
+    炼油:
+      stocks: [VLO, MPC, PSX]
+      description: 炼油厂
+
+XLV:
+  name: 医疗
+  etf: XLV
+  subthemes:
+    制药:
+      stocks: [JNJ, PFE, MRK, LLY]
+      description: 大型制药
+    生物科技:
+      stocks: [UNH, AMGN, GILD]
+      description: 生物制药
+    医疗器械:
+      stocks: [ABT, MDT, DHR]
+      description: 医疗设备
+    医疗服务:
+      stocks: [UNH, CI, HUM]
+      description: 医疗保险、服务
+
+XLI:
+  name: 工业
+  etf: XLI
+  subthemes:
+    航空航天:
+      stocks: [BA, LMT, RTX, NOC]
+      description: 航空国防
+    机械:
+      stocks: [CAT, DE, HON]
+      description: 工程机械
+    运输物流:
+      stocks: [UPS, FDX, UNP]
+      description: 物流运输
+    电力设备:
+      stocks: [GE, EMR, ETN]
+      description: 电气设备
+
+XLB:
+  name: 原材料
+  etf: XLB
+  subthemes:
+    化工:
+      stocks: [LIN, DOW, DD]
+      description: 化学品
+    金属矿业:
+      stocks: [FCX, NEM, AA]
+      description: 金属开采
+    农化:
+      stocks: [MOS, CF, FMC]
+      description: 农业化工
+
+XLU:
+  name: 公用事业
+  etf: XLU
+  subthemes:
+    电力:
+      stocks: [NEE, DUK, SO]
+      description: 电力公司
+    水务:
+      stocks: [AWK, WTRG, AOS]
+      description: 水务公司
+    燃气:
+      stocks: [AEP, SRE, D]
+      description: 燃气供应
+
+XLP:
+  name: 必选消费
+  etf: XLP
+  subthemes:
+    食品饮料:
+      stocks: [KO, PEP, PG]
+      description: 食品饮料
+    日用品:
+      stocks: [PG, CL, CHD]
+      description: 日用消费品
+    零售超市:
+      stocks: [WMT, COST, TGT]
+      description: 超市零售
+
+XLRE:
+  name: 地产
+  etf: XLRE
+  subthemes:
+    商业地产:
+      stocks: [SPG, O, PLD]
+      description: 商业REITs
+    住宅地产:
+      stocks: [AVB, EQR, ESS]
+      description: 住宅REITs
+    数据中心:
+      stocks: [AMT, CCI, DLR]
+      description: 数据中心REITs
+
+XLC:
+  name: 通信
+  etf: XLC
+  subthemes:
+    电信运营:
+      stocks: [VZ, T, TMUS]
+      description: 电信运营商
+    媒体娱乐:
+      stocks: [DIS, NFLX, EA]
+      description: 媒体娱乐
+    广告:
+      stocks: [GOOGL, META, SNAP]
+      description: 数字广告
+
+SPY:
+  name: 大盘基准
+  etf: SPY
+  subthemes:
+    Mag7:
+      stocks: [AAPL, MSFT, GOOGL, AMZN, NVDA, META, TSLA]
+      description: 七大科技巨头

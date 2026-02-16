@@ -1,0 +1,13 @@
+polars
+duckdb
+alpaca-py
+ib_insync
+openbb
+python-dotenv
+datadog
+requests
+pandas
+pyarrow
+yfinance
+pytest
+pytest-asyncio
